@@ -1,5 +1,3 @@
-# List of Public GTFS-RT Vehicle Position Feeds
-
 * Santa Monica (Big Blue Bus)
   * ```http://gtfs.bigbluebus.com/vehiclepositions.bin```
 * Cincinnati (Cincinnati Metro)
