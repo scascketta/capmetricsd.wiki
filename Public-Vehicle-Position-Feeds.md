@@ -19,4 +19,4 @@
 * York, Ontario, CA (York Regional Transit)
   * ```http://rtu.york.ca/gtfsrealtime/VehiclePositions```
 * Austin, TX (Capital Metro)
-  * ```https://data.texas.gov/download/i5qp-g5fd/application/octet-stream```
+  * ```https://data.texas.gov/download/eiei-9rpf/application/octet-stream```
